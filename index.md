@@ -12,7 +12,7 @@ This work resulted in a paper accepted at [SPIE 2026](https://www.spie.org/optic
 
 My research interests include deep learning, computer vision, representation learning, and generative models.
 
-<span style="color: red;"> As my upcoming academic year will be fully dedicated to research, I am actively seeking research internships and collaborations to work toward top-tier publications.</span>
+**<span style="color: red;"> As my upcoming academic year will be fully dedicated to research, I am actively seeking research internships and collaborations to work toward top-tier publications.</span>**
 
 ## News
 - **[Jun. 2026]** One paper submitted to [IEEE Sensors](assets/files/8726_Farach_LiDAR_Segmentation.pdf). 
