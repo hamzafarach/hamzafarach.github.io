@@ -10,9 +10,9 @@ I am a French dual-degree **Master’s student in Computer Science** at [Keio Un
 Previously, I completed a 5-month research internship at [InterDigital R&D France](https://www.interdigital.com/), where I worked on film grain analysis.
 This work resulted in a paper accepted at [SPIE 2026](https://www.spie.org/optics-photonics/presentation/Film-grain-needs-attention/14217-17) and the **filing of two patents**.
 
-My research interests include deep learning, computer vision, representation learning, and diffusion models for image/video editing.
+My research interests include deep learning, computer vision, representation learning, and generative models.
 
-
+<span style="color: red;"> As my upcoming academic year will be fully dedicated to research, I am actively seeking research internships and collaborations to work toward top-tier publications.</span>
 
 ## News
 - **[Jun. 2026]** One paper submitted to [IEEE Sensors](assets/files/8726_Farach_LiDAR_Segmentation.pdf). 
