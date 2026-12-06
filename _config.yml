@@ -1,14 +1,13 @@
 # Basic Information 
 title: Hamza Farach
-position: M.Sc. student 
+position: Keio / Centrale Nantes M.Sc.
 affiliation: Keio University/Ecole Centrale Nantes
 email: hamza35 (at) keio.jp
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Hamza Farach, deep learning, computer vision, video-text representation learning, vision-language, film grain, Keio University, KAUST
+description: Personal homepage of Hamza Farach, M.Sc. student in Computer Science at Keio University and École Centrale de Nantes, and research intern at KAUST working on video-text representation learning.
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -19,7 +18,8 @@ linkedin: https://www.linkedin.com/in/hamza-farach-8b443a2b1/
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/hmz_portrait.jpg
+avatar: ./assets/img/profile-384.webp
+avatar_full: ./assets/img/hmz_portrait.jpg
 favicon: ./assets/img/nn_logo.png
 favicon_dark: ./assets/img/nn_logo.png
 

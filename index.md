@@ -2,44 +2,111 @@
 layout: homepage
 ---
 
+<h2 id="about-me">About Me</h2>
 
-## About Me
+<p>I am a dual-degree Master’s student in CS at <a href="https://www.keio.ac.jp/en/">Keio University</a> (Japan) and <a href="https://www.ec-nantes.fr/english-version">École Centrale de Nantes</a> (France). My research focuses on video-text representation learning and on incorporating video into multimodal LLMs (MLLMs).</p>
 
-I am a French dual-degree **Master’s student in Computer Science** at [Keio University](https://www.keio.ac.jp/en/) (Japan) and [École Centrale de Nantes](https://www.ec-nantes.fr/english-version) (France). I am currently conducting research in the [Ohtsuki Laboratory](https://www.ohtsuki.ics.keio.ac.jp/) under the supervision of **Professor Tomoaki Ohtsuki**, focusing on deep learning methods for 3D human perception.
+<p class="research-highlights">I have <strong>2 first-author papers</strong>, including <strong>1× SPIE</strong> and <strong>1× arXiv preprint (ViFCLIP)</strong>, and <strong>2 filed patents</strong> on film grain analysis.</p>
 
-Previously, I completed a 5-month research internship at [InterDigital R&D France](https://www.interdigital.com/), where I worked on film grain analysis.
-This work resulted in a paper accepted at [SPIE 2026](https://www.spie.org/optics-photonics/presentation/Film-grain-needs-attention/14217-17) and the **filing of two patents**.
+<h2 id="research-interests">Research Interests</h2>
 
-My research interests include deep learning, computer vision, representation learning, and generative models.
+<ul class="interest-list">
+  <li>
+    <strong class="interest-title">Vision-Language</strong>
+    <div class="interest-content">
+      <p class="interest-description">Multimodal understanding and fine-grained video-text alignment</p>
+      <p class="interest-papers">
+        <a class="interest-paper" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2611.37688">ViFCLIP <span class="interest-venue">(Preprint)</span></a>
+      </p>
+    </div>
+  </li>
+</ul>
 
-**<span style="color: red;"> As my upcoming academic year will be fully dedicated to research, I am actively seeking research internships and collaborations to work toward top-tier publications.</span>**
+<div class="news-section">
+  <h2 id="news"><button id="news-toggle" class="news-heading" type="button" aria-controls="news-list" aria-expanded="true" disabled>News</button></h2>
+  <div class="news-wrap">
+    <ul id="news-list" class="news-list">
+      <li><span class="news-date">Nov 2026</span><span class="news-body">Preprint (<a href="https://uliege-viulab.github.io/vifclip/">ViFCLIP</a>) is released on arXiv 🚀</span></li>
+      <li><span class="news-date">Sep 2026</span><span class="news-body">Started a research internship at <a href="https://www.kaust.edu.sa/">KAUST</a> on video-text representation learning</span></li>
+      <li><span class="news-date">Aug 2026</span><span class="news-body">One paper (<a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14217/142170G/Film-grain-needs-attention/10.1117/12.3111685.short">Film Grain Needs Attention</a>) gets accepted to SPIE 🎉</span></li>
+      <li><span class="news-date">Oct 2025</span><span class="news-body">Entered the Graduate School of Keio University 🎓</span></li>
+      <li><span class="news-date">Sep 2025</span><span class="news-body">Completed a 5-month research internship at <a href="https://www.interdigital.com/">InterDigital R&amp;D France</a> on film grain analysis and deep learning–based similarity metrics</span></li>
+    </ul>
+  </div>
+</div>
 
-## News
-- **[Jun. 2026]** One paper submitted to [IEEE Sensors](assets/files/8726_Farach_LiDAR_Segmentation.pdf). 
-- **[May. 2026]** One paper accepted to [SPIE](https://www.spie.org/optics-photonics/presentation/Film-grain-needs-attention/14217-17) on **film grain analysis** !
-- **[Oct. 2025]** Entered the Graduate School of Keio University 🎓
-- **[Sept. 2025]** Completed a **5-month research internship** at [InterDigital R&D France](https://www.interdigital.com/), working on **film grain analysis** and **deep learning–based similarity metrics**.
+<h2 id="experience">Experience</h2>
 
-## Education
-* **M.Sc. in Computer Science**, Keio University (Japan) | *GPA: 3.83/4.0* | *2025 - Present*
-* **M.Sc. in Engineering**, École Centrale de Nantes (France) | *GPA: 3.99/4.0* | *2023 - Present*
-* **Lycée Louis-le-Grand**, CPGE – *Top-tier intensive undergraduate program* | *2020 – 2023*
+<div class="experience-timeline">
+  <ol class="exp-list" style="--cols: 3">
+    <li class="exp-item">
+      <div class="exp-date"><time datetime="2025">2025</time></div>
+      <span class="exp-track" aria-hidden="true"></span>
+      <img class="exp-logo" src="assets/img/org/interdigital.png" alt="InterDigital" width="40" height="40" loading="lazy" decoding="async" />
+      <div class="exp-body">
+        <div class="exp-org">InterDigital</div>
+        <div class="exp-role">Research Intern</div>
+        <div class="exp-meta">France · 5 months</div>
+      </div>
+    </li>
+    <li class="exp-item">
+      <div class="exp-date"><time datetime="2025-09">Sep 2025</time> – Present</div>
+      <span class="exp-track" aria-hidden="true"></span>
+      <img class="exp-logo exp-logo-institution" src="assets/img/org/keio.png" alt="Keio University" width="36" height="36" loading="lazy" decoding="async" />
+      <div class="exp-body">
+        <div class="exp-org">Keio University</div>
+        <div class="exp-role">Graduate Researcher</div>
+        <div class="exp-meta">LiDAR 3D human perception</div>
+      </div>
+    </li>
+    <li class="exp-item exp-item-latest">
+      <div class="exp-date"><time datetime="2026-09">Sep 2026</time> – Present</div>
+      <span class="exp-track" aria-hidden="true"><span class="exp-arrow"></span></span>
+      <img class="exp-logo" src="assets/img/org/kaust.png" alt="KAUST" width="40" height="40" loading="lazy" decoding="async" />
+      <div class="exp-body">
+        <div class="exp-org">KAUST <span class="exp-latest-label">Most recent</span></div>
+        <div class="exp-role">Research Intern</div>
+        <div class="exp-meta">Video-text representation learning</div>
+      </div>
+    </li>
+  </ol>
+</div>
 
-## Experience
+<h2 id="education">Education</h2>
 
-* **Ohtsuki Laboratory, Keio University**, Graduate Researcher | *Japan* | *2025 – Present*
-  * Developing deep learning methods for 3D human perception and pose estimation.
-  * **Outputs:** 1 paper submitted to [IEEE Sensors](assets/files/8726_Farach_LiDAR_Segmentation.pdf).
+<div class="experience-timeline">
+  <ol class="exp-list" style="--cols: 3">
+    <li class="exp-item">
+      <div class="exp-date"><time datetime="2020">2020</time> – <time datetime="2023">2023</time></div>
+      <span class="exp-track" aria-hidden="true"></span>
+      <span class="exp-logo exp-logo-institution exp-logo-icon" aria-hidden="true"><i class="fas fa-university"></i></span>
+      <div class="exp-body">
+        <div class="exp-org">Lycée Louis-le-Grand</div>
+        <div class="exp-role">CPGE, intensive undergraduate program</div>
+        <div class="exp-meta">Paris, France</div>
+      </div>
+    </li>
+    <li class="exp-item">
+      <div class="exp-date"><time datetime="2023">2023</time> – Present</div>
+      <span class="exp-track" aria-hidden="true"></span>
+      <img class="exp-logo exp-logo-institution" src="assets/img/org/centrale.png" alt="École Centrale de Nantes" width="36" height="36" loading="lazy" decoding="async" />
+      <div class="exp-body">
+        <div class="exp-org">École Centrale de Nantes</div>
+        <div class="exp-role">M.Sc. in Engineering</div>
+        <div class="exp-meta">France · GPA 3.99/4.0</div>
+      </div>
+    </li>
+    <li class="exp-item exp-item-latest">
+      <div class="exp-date"><time datetime="2025-10">Oct 2025</time> – Present</div>
+      <span class="exp-track" aria-hidden="true"><span class="exp-arrow"></span></span>
+      <img class="exp-logo exp-logo-institution" src="assets/img/org/keio.png" alt="Keio University" width="36" height="36" loading="lazy" decoding="async" />
+      <div class="exp-body">
+        <div class="exp-org">Keio University <span class="exp-latest-label">Most recent</span></div>
+        <div class="exp-role">M.Sc. in Computer Science</div>
+        <div class="exp-meta">Japan · GPA 3.92/4.0</div>
+      </div>
+    </li>
+  </ol>
+</div>
 
-* **InterDigital R&D**, Research Intern | *France* | *2025*
-  * Developed an attention-based deep learning model achieving state-of-the-art performance for normative film grain analysis.
-  * Designed the first deep learning-based similarity metric tailored to film grain characteristics.
-  * **Outputs:** 1 paper accepted at [SPIE 2026](https://www.spie.org/optics-photonics/presentation/Film-grain-needs-attention/14217-17) and 2 filed invention patents.
-
-## Projects
-
-* **[Numerical Optimization Benchmark](https://github.com/hamza963213/Numerical-Optimization-From-Scratch/tree/main)** | *École Centrale de Nantes* | *2024*
-  * From-scratch implementation of first and second-order optimization algorithms (Gradient Descent, Conjugate Gradient, Newton, Quasi-Newton, Gauss-Newton, Levenberg-Marquardt).
 {% include_relative _includes/publications.md %}
-
-{% include_relative _includes/services.md %}
