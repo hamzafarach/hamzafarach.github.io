@@ -79,7 +79,7 @@ layout: homepage
     <li class="exp-item">
       <div class="exp-date"><time datetime="2020">2020</time> – <time datetime="2023">2023</time></div>
       <span class="exp-track" aria-hidden="true"></span>
-      <span class="exp-logo exp-logo-institution exp-logo-icon" aria-hidden="true"><i class="fas fa-university"></i></span>
+      <img class="exp-logo exp-logo-institution" src="assets/img/org/llg.png" alt="Lycée Louis-le-Grand" width="36" height="36" loading="lazy" decoding="async" />
       <div class="exp-body">
         <div class="exp-org">Lycée Louis-le-Grand</div>
         <div class="exp-role">CPGE, intensive undergraduate program</div>

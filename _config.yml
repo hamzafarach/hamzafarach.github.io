@@ -1,8 +1,10 @@
+url: https://hamzafarach.github.io
+baseurl: ""
 # Basic Information 
 title: Hamza Farach
 position: Keio / Centrale Nantes M.Sc.
 affiliation: Keio University/Ecole Centrale Nantes
-email: hamza35 (at) keio.jp
+email: hamzafarach963 (at) gmail.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
@@ -12,7 +14,7 @@ description: Personal homepage of Hamza Farach, M.Sc. student in Computer Scienc
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 cv_link: assets/files/CV_Farach_2026.pdf
-github_link: https://github.com/hamza963213
+github_link: https://github.com/hamzafarach
 linkedin: https://www.linkedin.com/in/hamza-farach-8b443a2b1/
 
 
@@ -20,8 +22,8 @@ linkedin: https://www.linkedin.com/in/hamza-farach-8b443a2b1/
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
 avatar: ./assets/img/profile-384.webp
 avatar_full: ./assets/img/hmz_portrait.jpg
-favicon: ./assets/img/nn_logo.png
-favicon_dark: ./assets/img/nn_logo.png
+favicon: ./assets/img/hf_logo.png
+favicon_dark: ./assets/img/hf_logo_dark.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
