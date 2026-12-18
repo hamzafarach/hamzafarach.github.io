@@ -534,3 +534,8 @@ a:focus-visible, .news-heading:focus-visible { outline: 2px solid #006699; outli
   html { scroll-behavior: auto; }
   .homepage *, .homepage *::before, .homepage *::after { transition: none !important; animation: none !important; }
 }
+
+.image.avatar img { aspect-ratio: 1 / 1; height: auto; object-fit: cover; object-position: 50% 12%; }
+
+.image.avatar img { width: 156px !important; height: 156px !important; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 12%; border-radius: 50% !important; }
+@media (max-width: 960px) { .image.avatar img { width: 112px !important; height: 112px !important; } }
