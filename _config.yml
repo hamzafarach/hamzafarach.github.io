@@ -20,8 +20,8 @@ linkedin: https://www.linkedin.com/in/hamza-farach-8b443a2b1/
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/profile-384.webp
-avatar_full: ./assets/img/hmz_portrait.jpg
+avatar: ./assets/img/profile.png
+avatar_full: ./assets/img/profile.png
 favicon: ./assets/img/hf_logo.png
 favicon_dark: ./assets/img/hf_logo_dark.png
 
